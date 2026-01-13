@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand colors - warm earth tones */
+  --color-primary-50: #fdf8f6;
+  --color-primary-100: #f2e8e5;
+  --color-primary-200: #eaddd7;
+  --color-primary-300: #e0cec7;
+  --color-primary-400: #d2bab0;
+  --color-primary-500: #bfa094;
+  --color-primary-600: #a18072;
+  --color-primary-700: #977669;
+  --color-primary-800: #846358;
+  --color-primary-900: #6f5349;
+  --color-primary-950: #3a2a24;
+
+  /* Secondary - soft greens */
+  --color-secondary-50: #f6f7f6;
+  --color-secondary-100: #e3e5e2;
+  --color-secondary-200: #c6cbc4;
+  --color-secondary-300: #a2aa9f;
+  --color-secondary-400: #7e897a;
+  --color-secondary-500: #636e5f;
+  --color-secondary-600: #4e574b;
+  --color-secondary-700: #40473e;
+  --color-secondary-800: #363b34;
+  --color-secondary-900: #2f332d;
+  --color-secondary-950: #181a17;
+
+  /* Accent - gold/amber */
+  --color-accent-50: #fefdf8;
+  --color-accent-100: #fef9e7;
+  --color-accent-200: #fcf0c3;
+  --color-accent-300: #f9e38f;
+  --color-accent-400: #f5ce52;
+  --color-accent-500: #f0b929;
+  --color-accent-600: #da9518;
+  --color-accent-700: #b56f15;
+  --color-accent-800: #935718;
+  --color-accent-900: #794819;
+  --color-accent-950: #45250a;
+
+  /* Semantic colors */
+  --color-background: hsl(30 20% 98%);
+  --color-foreground: hsl(30 10% 10%);
+  --color-muted: hsl(30 10% 96%);
+  --color-muted-foreground: hsl(30 5% 45%);
+  --color-border: hsl(30 15% 90%);
+
+  /* Fonts */
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+  --font-serif: var(--font-serif), Georgia, serif;
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
